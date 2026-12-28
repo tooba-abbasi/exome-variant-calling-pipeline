@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Exome variant-calling pipeline (FASTQ to filtered VCF, hg38)"
+authors:
+  - family-names: Abbasi
+    given-names: Tooba
+repository-code: "https://github.com/tooba-abbasi/exome-variant-calling-pipeline"
+license: MIT
+date-released: "2026-12-28"
