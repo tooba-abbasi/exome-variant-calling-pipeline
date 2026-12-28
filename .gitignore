@@ -1,0 +1,17 @@
+00_raw_fastq/
+01_qc_fastqc/
+02_trimmed/
+03_align/
+04_md_markdup/
+05_bqsr/
+06_variants/
+ref/
+resources/
+logs/
+tmp/
+get_ref_seq.sh
+*.bam
+*.bai
+*.vcf.gz
+*.tbi
+*.fastq.gz
